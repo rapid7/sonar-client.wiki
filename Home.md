@@ -1,1 +1,1 @@
-Welcome to the sonar-client wiki!
+More information about Sonar can be found on the main [Project Sonar repository](https://github.com/rapid7/sonar) and its [Wiki](https://github.com/rapid7/sonar/wiki).
