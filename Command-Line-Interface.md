@@ -1,3 +1,4 @@
+```
 $ sonar help 
 
 Commands:
@@ -16,3 +17,4 @@ Options:
 
 --exact (bool flag search for the query string exactly, do not including partial string matches)
 --record_limit (Maximum number of records to fetch)
+```
